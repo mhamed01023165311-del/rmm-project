@@ -1,0 +1,3 @@
+rootProject.name = "rmm-project"
+include ':app'
+
